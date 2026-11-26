@@ -14,7 +14,7 @@ The repositories below include open-source tools, independent benchmarks, creden
 2. **Systems that don't talk.** The count your line reports doesn't match the count your ERP received, and someone spends days each month finding out why. Integrations, protocol bridges and reconciliation.
 3. **Machine software an AI wrote that won't run.** An HMI or device prototype that demos well but that nobody can deploy, extend or debug. I take it over and make it survive production.
 
-**For hire.** [boheastill.com](https://boheastill.com/?r=gh-profile): fixed scope, milestone payments, and you own the source outright. Client projects run on servers in the US, and client data stays there.
+**For hire.** [boheastill.com](https://boheastill.com/?r=gh-profile) · **[3-day Feasibility Sprint ($750, runnable demo included)](https://boheastill.com/sprint/?r=gh-profile)** · [hi@boheastill.com](mailto:hi@boheastill.com) — fixed scope, milestone payments, and you own the source outright. Client projects run on servers in the US, and client data stays there.
 
 ## Production experience
 
